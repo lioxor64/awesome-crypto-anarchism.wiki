@@ -53,3 +53,11 @@ It is anarchy of individualism, security, anonimity and privacy that is accompli
 * [Wikipedia](https://en.wikipedia.org/wiki/Crypto-anarchism) - Wikipedia article on crypto-anarchism.
 * [The Crypto Anarchist Manifesto](https://www.activism.net/cypherpunk/crypto-anarchy.html) - The document that introduced the basic principles of crypto-anarchism.
 * [The Cyphernomicon](https://nakamotoinstitute.org/static/docs/cyphernomicon.txt) - Crypto-anarhism FAQ with basic ideas and effects of crypto-anarchism.
+
+## Note :
+
+All of the materials in our Wiki belongs to Anonutopia and they are the part of scientific research by our core team-member Lioxic. For all share and questions, please, use our email address or commit freely in our GitHub.
+
+Yours,
+
+Anonutopia
